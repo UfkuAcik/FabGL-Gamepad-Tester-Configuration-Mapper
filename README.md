@@ -186,3 +186,12 @@ This project relies on the incredible work of the open-source community. Special
 **AI Disclosure:** Portions of the code and documentation in this project were generated, structured, or refined with the assistance of Artificial Intelligence (Google DeepMind's Advanced Agentic Coding tools). 
 
 **License:** This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. Because this project statically links against the [FabGL](https://github.com/fdivitto/FabGL) library (which is licensed under GPLv3), this project is distributed under the same terms. You are free to use, modify, and distribute this tool; however, any derivative works or binaries built from this project must also be open-source and licensed under GPLv3.
+
+---
+
+## Support / Donate
+
+Enjoying this project? Instead of buying me a coffee, please consider supporting LÖSEV (Foundation for Children with Leukemia) with a donation.
+
+- [Donate to LÖSEV (English)](https://www.losev.org.tr/v6/en)
+- [Donate to LÖSEV (Direct Page — TR)](https://www.losev.org.tr/bagis)
